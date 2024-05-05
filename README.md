@@ -13,17 +13,10 @@ Authors: [Pu Ren](https://paulpuren.github.io/), [Chengping Rao](https://scholar
 - Leverage a sequential training strategy via temporal domain decomposition to improve the scalability of the PINNs.
 - Design a novel surrogate modeling strategy to account for parametric loading, which estimates the wave propagation in semi-infinite domain given the seismic loading at different locations.
 
-## Requirements
-
-Forthcoming...
-
 ## Datasets
 
-Forthcoming...
+The dataset is provided via a [Google Drive link](https://drive.google.com/file/d/15B8SA1EXjFs_1uFZZJxpoqrmqHYF5b9J/view?usp=sharing). 
 
-## Code
-
-Forthcoming...
 
 ## Citation
 
